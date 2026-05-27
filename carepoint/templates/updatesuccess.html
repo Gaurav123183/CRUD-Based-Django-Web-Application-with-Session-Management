@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Update Successful</title>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <style>
+
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:'Poppins',sans-serif;
+        }
+
+        body{
+            height:100vh;
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            background:linear-gradient(to right,#dbeafe,#ecfeff);
+            overflow:hidden;
+        }
+
+        .success-card{
+            width:520px;
+            background:white;
+            padding:45px;
+            border-radius:30px;
+            text-align:center;
+            box-shadow:0px 10px 35px rgba(0,0,0,0.1);
+            position:relative;
+            animation:popup 0.5s ease;
+        }
+
+        @keyframes popup{
+
+            from{
+                transform:scale(0.7);
+                opacity:0;
+            }
+
+            to{
+                transform:scale(1);
+                opacity:1;
+            }
+
+        }
+
+        .success-icon{
+            width:110px;
+            height:110px;
+            background:#16a34a;
+            color:white;
+            margin:auto;
+            border-radius:50%;
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            font-size:50px;
+            box-shadow:0px 6px 20px rgba(22,163,74,0.4);
+        }
+
+        h1{
+            margin-top:25px;
+            color:#0f172a;
+            font-size:35px;
+        }
+
+        p{
+            margin-top:18px;
+            color:#64748b;
+            font-size:16px;
+            line-height:28px;
+        }
+
+        .btn-group{
+            margin-top:35px;
+            display:flex;
+            justify-content:center;
+            gap:18px;
+        }
+
+        .btn{
+            padding:14px 24px;
+            border:none;
+            border-radius:14px;
+            color:white;
+            font-size:15px;
+            font-weight:bold;
+            cursor:pointer;
+            transition:0.3s;
+        }
+
+        .btn:hover{
+            transform:translateY(-3px);
+        }
+
+        .dashboard-btn{
+            background:#2563eb;
+        }
+
+        .edit-btn{
+            background:#16a34a;
+        }
+
+        .circle{
+            position:absolute;
+            border-radius:50%;
+            background:rgba(22,163,74,0.08);
+        }
+
+        .circle1{
+            width:130px;
+            height:130px;
+            top:-45px;
+            left:-45px;
+        }
+
+        .circle2{
+            width:170px;
+            height:170px;
+            bottom:-60px;
+            right:-60px;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <div class="success-card">
+
+        <div class="circle circle1"></div>
+        <div class="circle circle2"></div>
+
+        <div class="success-icon">
+            <i class="fa-solid fa-check"></i>
+        </div>
+
+        <h1>Update Successful!</h1>
+
+        <p>
+            Patient details have been updated successfully in the 
+            CarePoint Hospital Management System.
+        </p>
+
+        <div class="btn-group">
+
+           <a href="{% url 'dashboard_page' %}">
+
+    <button type="button" class="btn dashboard-btn">
+        <i class="fa-solid fa-table-columns"></i> Dashboard
+    </button>
+
+</a>
+
+
+
+        </div>
+
+    </div>
+
+</body>
+</html>
